@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelNex AI user dashboard with profile, saved trips, wishlist, travel history, notifications, calendar, and settings.">
+  <title>TravelNex AI | User Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="user.css">
+  <script src="script.js" defer></script>
+  <script src="user.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a class="active" href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title reveal">User Dashboard</h1>
+      <p class="section-subtitle reveal">Manage your profile, trips, notifications, and account settings from one reusable workspace.</p>
+
+      <div class="user-kpi reveal">
+        <article class="kpi-item card"><h4>Saved Trips</h4><strong data-count="savedTrips">0</strong></article>
+        <article class="kpi-item card"><h4>Upcoming Trips</h4><strong data-count="upcomingTrips">0</strong></article>
+        <article class="kpi-item card"><h4>Notifications</h4><strong data-count="notifications">0</strong></article>
+      </div>
+
+      <section class="user-layout">
+        <aside class="card user-sidebar reveal">
+          <nav class="user-menu" aria-label="Dashboard modules">
+            <button class="active" type="button" data-user-tab="profile">User Profile</button>
+            <button type="button" data-user-tab="savedTrips">Saved Trips</button>
+            <button type="button" data-user-tab="wishlist">Wishlist</button>
+            <button type="button" data-user-tab="travelHistory">Travel History</button>
+            <button type="button" data-user-tab="upcomingTrips">Upcoming Trips</button>
+            <button type="button" data-user-tab="notifications">Notifications</button>
+            <button type="button" data-user-tab="travelCalendar">Travel Calendar</button>
+            <button type="button" data-user-tab="bookingHistory">Booking History</button>
+            <button type="button" data-user-tab="settings">Settings</button>
+          </nav>
+        </aside>
+
+        <section class="card reveal u-p-24">
+          <article class="user-panel active" data-user-panel="profile">
+            <h3>User Profile</h3>
+            <p>Profile details are token-aware and ready for protected API reads.</p>
+            <div data-profile-root></div>
+          </article>
+
+          <article class="user-panel" data-user-panel="savedTrips">
+            <h3>Saved Trips</h3>
+            <p>Your saved journeys for quick revisit and booking.</p>
+            <ul class="user-list" data-list="savedTrips"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="wishlist">
+            <h3>Wishlist</h3>
+            <p>Destinations and packages you plan to explore next.</p>
+            <ul class="user-list" data-list="wishlist"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="travelHistory">
+            <h3>Travel History</h3>
+            <p>Completed trips with status snapshots.</p>
+            <ul class="user-list" data-list="travelHistory"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="upcomingTrips">
+            <h3>Upcoming Trips</h3>
+            <p>Future bookings and departures in one timeline.</p>
+            <ul class="user-list" data-list="upcomingTrips"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="notifications">
+            <h3>Notifications</h3>
+            <p>Real-time updates for price drops and booking actions.</p>
+            <ul class="user-list" data-list="notifications"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="travelCalendar">
+            <h3>Travel Calendar</h3>
+            <p>Visual month map of scheduled trip days.</p>
+            <div class="calendar-grid" data-calendar="travelCalendar"></div>
+          </article>
+
+          <article class="user-panel" data-user-panel="bookingHistory">
+            <h3>Booking History</h3>
+            <p>Reference all booking IDs and payment states.</p>
+            <ul class="user-list" data-list="bookingHistory"></ul>
+          </article>
+
+          <article class="user-panel" data-user-panel="settings">
+            <h3>Settings</h3>
+            <p>Reusable settings form ready for protected update APIs.</p>
+            <form class="settings-grid" data-settings-form>
+              <select name="preferredCurrency">
+                <option value="INR">INR</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+              </select>
+              <select name="emailAlerts">
+                <option value="true">Email Alerts On</option>
+                <option value="false">Email Alerts Off</option>
+              </select>
+              <select class="full" name="darkMode">
+                <option value="true">Dark Mode On</option>
+                <option value="false">Dark Mode Off</option>
+              </select>
+              <button class="btn full" type="submit">Save Settings</button>
+            </form>
+            <p class="status-note" data-settings-note>Settings changes will be sent to JWT-protected API endpoint.</p>
+          </article>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-credit">TravelNex AI. All rights reserved.</div></footer>
+</body>
+</html>

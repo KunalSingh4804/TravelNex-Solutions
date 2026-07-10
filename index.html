@@ -1,234 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TravelNex Solutions</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <!-- Iconscout Link  -->
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v2.1.6/css/unicons.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelNex AI helps you discover destinations, plan trips, and manage bookings with an intelligent travel SaaS experience.">
+  <title>TravelNex AI | Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="logo"><i class="fas fa-hiking"></i> TravelNex Solutions</a>
-        <nav class="navbar">
-            <div id="nav-close" class="fas fa-times"></div>
-            <a href="#home">home</a>
-            <a href="#category">Adventures</a>
-            <a href="#packages">packages</a>
-            <a href="#contact">contact</a>
-        </nav>
-        <div class="icons">
-            <div id="menu-btn" class="fas fa-bars"></div> 
-            <div id="search-btn" class="fas fa-search"></div>
-          
-        </div>
-    </header>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div class="site-loader" data-loader aria-hidden="true"><div class="loader-dot"></div></div>
 
-    <div class="search-form">
-        <div id="close-search" class="fas fa-times"></div>
-        <form action="">
-        <input type="search" name="" placeholder="search here..." id="search-box">
-        <label for="search-box" class="fas fa-search"></label>
-        </form>
-    </div>
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a class="active" href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
 
-    <section class="home" id="home">
-   
-        <div class="wrapper">
-           
-                <div class="box" style="background: url(images/home1.jpg) no-repeat;">
-                <div class="content">
-                    <span>never stop</span>
-                    <h3>exploring</h3>
-                    <p>TravelNex Solutions offers best deals on India tour packages.</p>
-                    <a href="#category" class="btn">get started</a>
-                </div>
-                </div>  
-        </div>
-    </section>
-
-    <!-- Adventure section -->
-
-    <section class="category" id="category">
-
-        <h1 class="heading">Adventure Idea!</h1>
-    
-        <div class="box-container">
-    
-            <div class="box">
-                <img src="images/category-1.jpg" alt="BungeeJumpingImg">
-                <h3>bungee jump</h3>
-                <p>Bungee jumping is an activity that involves a person jumping from a great height while connected to a large elastic cord.</p>
-                <a href="https://en.wikipedia.org/wiki/Bungee_jumping" class="btn">read more</a>
-            </div>
-    
-            <div class="box">
-                <img src="images/category-2.jpg" alt="ZipLinesImg">
-                <h3>zip lines</h3>
-                <p>A zip-line, zip line, zip-wire, or flying fox is a pulley suspended on a cable, usually made of stainless steel, mounted on a slope.</p>
-                <a href="https://en.wikipedia.org/wiki/Zip_line" class="btn">read more</a>
-            </div>
-    
-            <div class="box">
-                <img src="images/category-3.jpg" alt="canoeingImg">
-                <h3>Canoeing</h3>
-                <p>Canoeing is an activity which involves paddling a canoe with a single-bladed paddle.</p>
-                <a href="https://en.wikipedia.org/wiki/Canoeing" class="btn">read more</a>
-            </div>
-    
-        </div>
-    
-    </section>
-    <section class="packages" id="packages">
-
-        <h1 class="heading">popular packages</h1>
-    
-        <div class="box-container">
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-1.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Manali Package</h3>
-                    <p>Kullu Manali Shimla has always been a very popular destination for the old, young travelers as well as newly married couples who look for cheapest Manali tour packages &amp; Manali Honeymoon Packages to experience the perfect solitude and calmness at its best.</p>
-                    <div class="price">Rs 5,999 - Rs 8,999</div>
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-2.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Goa Package</h3>
-                    <p>The most popular beach of Goa, Baga is located close to Calangute beach, around 30 Km North of Panaji. Baga is popular for its nightlife with some very famous clubs such as Brittos, Titos and Mambos.There is also a range of water sports that you can try your hands at.</p>
-                    <div class="price">Rs 7,999 - Rs 12,999</div>
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-3.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Delhi Package</h3>
-                    <p>Boasting cultural diversity and rich heritage, Delhi is home to several temples, tombs, gardens, forts, museums, markets and more. We take you to some of the best spots in the city. Pick the best packages from here and enjoy the tour of Delhi with guide.</p>
-                    <div class="price">Rs 2,999 - Rs 8,999</div>
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-4.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Jaipur Package</h3>
-
-                    <p>We organise Jaipur &amp; Rajasthan tours that offer incredible attractions like Forts and Palaces, Deserts, Traditional Villages, colorful cattle fairs, sacred places, camel safaris, beautiful lakes, hill stations and the people. </p>
-                    <div class="price">Rs 11,999 - Rs15,999</div>
-
-                    <p>We organise Jaipur & Rajasthan tours that offer incredible attractions like Forts and Palaces, Deserts, Traditional Villages, colorful cattle fairs, sacred places, camel safaris, beautiful lakes, hill stations and the people. </p>
-                    <div class="price">Rs 11,999 - Rs 15,999</div>
-
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-5.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Kerala Package</h3>
-                    <p>A trip to Kerala is always an experience through greenery to the hills and its climate. Browse through our hand-picked Kerala tour packages prepared for you. Our experts are also available to prepare customised tourism packages</p>
-                    <div class="price">Rs 4,999 - Rs 9,999</div>
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-            <div class="box">
-                <div class="image">
-                    <img src="images/img-6.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Darjeeling Package</h3>
-                    <p>A trip to Darjeeling will include a ride on the famous Himalayan Railway, a visit to Tiger Hill, or a tour of the stunning landscaped gardens here. Activities like hiking and boating. Do not miss out on a trip to Darjeeling Is famous Mall Road</p>
-                    <div class="price">Rs 20,000 - Rs 25,000</div>
-                    <a href="#contact" class="btn">explore now</a>
-                </div>
-            </div>
-    
-        </div>
-    
-    </section>
-    <section class="contact" id="contact">
-    
-    <div class="wrapper1">
-        <div class="title1">
-          <h1>Contact us</h1>
-        </div>
-        <div class="contact-form">
-            <form method = "post" action = "contact_us.php">
-          <div class="input-fields">
-            
-            <input type="text" class="input"  placeholder="Name" name="name">
-            <input type="email" class="input"  placeholder="Email Address" name="email" pattern=".+@gmail\.com">
-            <input type="phone" class="input"  placeholder="Phone" name="phone">
-            <input type="text" class="input"  placeholder="Subject" name="subject">
+  <main id="main-content">
+    <section class="hero section">
+      <div class="container hero-shell">
+        <div class="hero-copy card reveal">
+          <span class="badge">Smart Trip Operating System</span>
+          <h1>Plan, optimize, and book every journey with TravelNex AI</h1>
+          <p>Convert travel intent into ready itineraries, personalized packages, and real-time dashboard insights across your adventures.</p>
+          <div class="hero-cta">
+            <a class="btn" href="ai-planner.html">Start AI Planner</a>
+            <a class="btn-ghost" href="destinations.html">Explore Destinations</a>
           </div>
-          <div class="msg">
-            <textarea placeholder="Message" name="message"></textarea> <br>
-            <div class="btn1"><button type="submit">send <i class="uil uil-message"></i></div>
+          <div class="search-box card">
+            <input type="search" data-filter-input placeholder="Search trending destinations, trips, or experiences">
+            <a class="btn" href="destinations.html">Search</a>
           </div>
+        </div>
+        <div class="hero-visual reveal">
+          <img src="images/home1.jpg" alt="Travel destination with mountain adventure scenery">
+          <div class="hero-stats">
+            <div class="stat-pill">98% planner satisfaction</div>
+            <div class="stat-pill">250+ AI-generated itineraries daily</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Trending Destinations</h2>
+        <p class="section-subtitle reveal">Discover where travelers are heading now with AI-ranked destination momentum.</p>
+        <div class="grid feature-grid">
+          <article class="card destination-card reveal" data-filter-item data-filter-text="manali mountains hiking cool weather">
+            <img src="images/img-1.jpg" alt="Snow peaks in Manali">
+            <div class="content">
+              <h3>Manali</h3>
+              <p>Mountain trails, cozy stays, and curated winter adventures for short and long escapes.</p>
+              <div class="meta"><span>Trending score 9.3</span><span>From Rs 5,999</span></div>
+            </div>
+          </article>
+          <article class="card destination-card reveal" data-filter-item data-filter-text="goa beaches nightlife water sports">
+            <img src="images/img-2.jpg" alt="Goa beach landscape">
+            <div class="content">
+              <h3>Goa</h3>
+              <p>Beach-driven itineraries with nightlife planning, water sports slots, and local food maps.</p>
+              <div class="meta"><span>Trending score 9.1</span><span>From Rs 7,999</span></div>
+            </div>
+          </article>
+          <article class="card destination-card reveal" data-filter-item data-filter-text="jaipur forts palace heritage culture">
+            <img src="images/img-4.jpg" alt="Jaipur architecture and forts">
+            <div class="content">
+              <h3>Jaipur</h3>
+              <p>Royal heritage routes with optimized city transfers and guided palace access windows.</p>
+              <div class="meta"><span>Trending score 8.8</span><span>From Rs 11,999</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Popular Trips</h2>
+        <p class="section-subtitle reveal">High-converting package journeys selected from the previous TravelNex catalog.</p>
+        <div class="grid feature-grid">
+          <article class="card trip-card reveal">
+            <img src="images/img-3.jpg" alt="Historic Delhi city landmarks">
+            <div class="content">
+              <h3>Delhi Cultural Sprint</h3>
+              <p>Temples, tombs, and food circuits mapped into a low-friction city itinerary with local guidance.</p>
+              <div class="meta"><span>4D / 3N</span><span>Rs 8,999</span></div>
+            </div>
+          </article>
+          <article class="card trip-card reveal">
+            <img src="images/img-5.jpg" alt="Kerala backwaters and greenery">
+            <div class="content">
+              <h3>Kerala Green Trail</h3>
+              <p>Backwaters, hills, and relaxed pacing with personalized route options for families and couples.</p>
+              <div class="meta"><span>5D / 4N</span><span>Rs 9,999</span></div>
+            </div>
+          </article>
+          <article class="card trip-card reveal">
+            <img src="images/img-6.jpg" alt="Darjeeling mountain and tea valley view">
+            <div class="content">
+              <h3>Darjeeling Signature Loop</h3>
+              <p>Tiger Hill sunrise, Himalayan railway highlights, and scenic breaks built for smooth pacing.</p>
+              <div class="meta"><span>6D / 5N</span><span>Rs 25,000</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Testimonials</h2>
+        <p class="section-subtitle reveal">What travelers and teams say after switching to TravelNex AI workflows.</p>
+        <div class="grid testimonial-grid">
+          <article class="card testimonial-card reveal">
+            <div class="content">
+              <h3>Ananya Mehra</h3>
+              <p class="quote">The AI Planner converted my rough ideas into a complete Goa trip in minutes. Booking and updates felt effortless.</p>
+            </div>
+          </article>
+          <article class="card testimonial-card reveal">
+            <div class="content">
+              <h3>Rohan Khanna</h3>
+              <p class="quote">I used to juggle tabs and spreadsheets. Now my dashboard gives one clear view for all trip decisions.</p>
+            </div>
+          </article>
+          <article class="card testimonial-card reveal">
+            <div class="content">
+              <h3>Priya Sharma</h3>
+              <p class="quote">Fast recommendations, better package quality, and smart day-by-day plans made this the best family trip yet.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card newsletter reveal">
+          <h2 class="section-title">Get weekly AI travel insights</h2>
+          <p class="section-subtitle">Join our newsletter for destination trends, limited offers, and planning playbooks.</p>
+          <form action="#" method="post">
+            <input type="email" name="newsletter_email" placeholder="Enter your email" aria-label="Email for newsletter" required>
+            <button class="btn" type="submit">Subscribe</button>
           </form>
         </div>
-        </div> 
-    
+      </div>
     </section>
-    <section class="footer">
+  </main>
 
-        <div class="box-container">
-    
-            <div class="box">
-                <h3>Quick links</h3>
-                <a href="#home">home</a>    
-                <a href="#packages">packages</a>
-                <a href="#query">query</a>
-            </div>
-    
-            <div class="box">
-                <h3>extra links</h3>
-                <a href="#contact">ask questions</a>
-                <a href="#">terms of use</a>
-                <a href="#">privacy policy</a>
-            </div>
-    
-            <div class="box">
-                <h3>contact info</h3>
-                <a href="tel:+919318324804"> <i class="fas fa-phone"></i> +91 9318324804 </a>
-                <a href="mailto: kunalsingh839469@gmail.com"> <i class="fas fa-envelope"></i> kunalsingh839469@gmail.com </a>
-                <a href="#"> <i class="fas fa-map"></i> GR.Noida, india - 201310 </a>
-            </div>
-    
-            <div class="box">
-                <h3>follow us</h3>
-                <a href="https://www.facebook.com/p.puu01"> <i class="fab fa-facebook-f"></i> facebook </a>
-                <a href="https://www.instagram.com/safarrr.mere__/"> <i class="fab fa-instagram"></i> instagram </a>
-                <a href="https://www.linkedin.com/in/kunal-singh-087272226/"> <i class="fab fa-linkedin"></i> linkedin </a>
-                <a href="https://github.com/KunalSingh4804"> <i class="fab fa-github"></i> github </a>
-            </div>
-        </div>
-        <div class="credit">created by <span>KSRcodes</span> | all rights reserved!</div>
-    </section>
-    <!-- footer section ends -->
-
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>TravelNex AI</h4>
+        <p>Modern travel SaaS platform for planning, packaging, and personalized destination discovery.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <p><a href="destinations.html">Destinations</a></p>
+        <p><a href="ai-planner.html">AI Planner</a></p>
+        <p><a href="dashboard.html">Dashboard</a></p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <p><a href="about.html">About</a></p>
+        <p><a href="contact.html">Contact</a></p>
+        <p><a href="auth.html">Authentication</a></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+919318324804">+91 9318324804</a></p>
+        <p><a href="mailto:kunalsingh839469@gmail.com">kunalsingh839469@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-credit">TravelNex AI. All rights reserved.</div>
+  </footer>
 </body>
 </html>

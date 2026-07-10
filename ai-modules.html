@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelNex AI modules hub with reusable AI components and Gemini-ready architecture.">
+  <title>TravelNex AI | AI Modules</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ai-modules.css">
+  <script src="script.js" defer></script>
+  <script type="module" src="ai-modules.js" defer></script>
+</head>
+<body class="ai-modules-page">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <h1 class="section-title reveal">AI Modules Hub</h1>
+      <p class="section-subtitle reveal">Reusable AI components with mock responses now and provider-based architecture ready for Gemini API integration.</p>
+      <div class="modules-toolbar reveal">
+        <p>Modules included: Trip Planner, Destination Recommendation, Budget Planner, Packing Checklist, Chatbot, Tips, Summary, Time-to-Visit, Attractions, Restaurants, Visa, and Emergency Contacts.</p>
+        <span class="status-pill" data-ai-mode>Initializing...</span>
+      </div>
+
+      <section class="module-grid" data-module-grid></section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-credit">TravelNex AI. All rights reserved.</div>
+  </footer>
+</body>
+</html>

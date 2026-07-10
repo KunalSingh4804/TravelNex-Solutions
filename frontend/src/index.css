@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply m-0 bg-slate-50 font-sans;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-4xl border border-white/45 bg-white/65 shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/60;
+  }
+
+  .glass-pill {
+    @apply rounded-full border border-white/30 bg-slate-950/45 px-4 py-2 text-xs font-semibold text-white backdrop-blur;
+  }
+
+  .btn-gradient {
+    @apply inline-flex min-h-12 items-center justify-center rounded-full bg-gradient-to-r from-brand-500 via-blue-500 to-emerald-500 px-6 py-3 text-sm font-semibold text-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:shadow-premium;
+  }
+
+  .btn-soft {
+    @apply inline-flex min-h-12 items-center justify-center rounded-full border border-slate-200/80 bg-white/80 px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-brand-200 hover:text-brand-700 dark:border-white/10 dark:bg-slate-900/60 dark:text-slate-100 dark:hover:border-brand-400;
+  }
+
+  .section-wrap {
+    @apply py-20 md:py-24;
+  }
+
+  .form-input {
+    @apply w-full rounded-2xl border border-slate-200/80 bg-white/85 px-4 py-3 text-sm text-slate-800 outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100 dark:border-white/10 dark:bg-slate-900/70 dark:text-white dark:placeholder:text-slate-400 dark:focus:ring-brand-500/20;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

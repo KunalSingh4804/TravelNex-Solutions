@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse trending and curated destinations on TravelNex AI with intelligent search and trip filters.">
+  <title>TravelNex AI | Destinations</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a class="active" href="destinations.html">Destinations</a>
+        <a href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <h1 class="section-title reveal">Destinations</h1>
+      <p class="section-subtitle reveal">Use interactive search to instantly filter destinations by vibe, climate, or travel style.</p>
+      <div class="search-box card reveal u-mb-24">
+        <input type="search" data-filter-input placeholder="Search: beach, mountains, heritage, family">
+        <span class="btn-ghost">Live Filter</span>
+      </div>
+      <div class="grid feature-grid">
+        <article class="card destination-card reveal" data-filter-item data-filter-text="manali mountain cold adventure">
+          <img src="images/img-1.jpg" alt="Manali mountain route">
+          <div class="content"><h3>Manali</h3><p>Cold weather escapes with trekking and valley routes.</p></div>
+        </article>
+        <article class="card destination-card reveal" data-filter-item data-filter-text="goa beach nightlife fun water sports">
+          <img src="images/img-2.jpg" alt="Goa beach coast">
+          <div class="content"><h3>Goa</h3><p>Beach breaks, nightlife plans, and coastal experiences.</p></div>
+        </article>
+        <article class="card destination-card reveal" data-filter-item data-filter-text="delhi cultural city heritage food">
+          <img src="images/img-3.jpg" alt="Delhi city heritage">
+          <div class="content"><h3>Delhi</h3><p>Monuments, markets, and city culture tracks.</p></div>
+        </article>
+        <article class="card destination-card reveal" data-filter-item data-filter-text="jaipur forts palace heritage rajasthan">
+          <img src="images/img-4.jpg" alt="Jaipur pink city architecture">
+          <div class="content"><h3>Jaipur</h3><p>Forts, palaces, and royal heritage experiences.</p></div>
+        </article>
+        <article class="card destination-card reveal" data-filter-item data-filter-text="kerala nature backwaters greenery relaxing">
+          <img src="images/img-5.jpg" alt="Kerala landscape">
+          <div class="content"><h3>Kerala</h3><p>Backwaters and calm nature itineraries.</p></div>
+        </article>
+        <article class="card destination-card reveal" data-filter-item data-filter-text="darjeeling tea hills scenic train">
+          <img src="images/img-6.jpg" alt="Darjeeling hills">
+          <div class="content"><h3>Darjeeling</h3><p>Scenic rail rides, tea gardens, and hill stations.</p></div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-credit">TravelNex AI. All rights reserved.</div></footer>
+</body>
+</html>

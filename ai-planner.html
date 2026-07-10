@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Generate customized itineraries using TravelNex AI Planner.">
+  <title>TravelNex AI | AI Planner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a class="active" href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title reveal">AI Planner</h1>
+      <p class="section-subtitle reveal">Build an itinerary in seconds based on destination, travel style, duration, and budget profile.</p>
+      <div class="reveal u-flex-center u-mb-24">
+        <a class="btn-ghost" href="ai-modules.html">Open Advanced AI Modules</a>
+      </div>
+      <section class="card panel reveal u-p-24">
+        <form class="form-grid" data-planner-form>
+          <input name="destination" type="text" placeholder="Destination (e.g., Goa)" required>
+          <input name="days" type="number" min="2" max="20" placeholder="Trip length in days" required>
+          <select name="vibe" required>
+            <option value="">Select travel vibe</option>
+            <option value="adventure">Adventure</option>
+            <option value="relaxed">Relaxed</option>
+            <option value="culture-first">Culture-first</option>
+            <option value="balanced">Balanced</option>
+          </select>
+          <select name="budget" required>
+            <option value="">Select budget profile</option>
+            <option value="budget">Budget</option>
+            <option value="medium">Medium</option>
+            <option value="premium">Premium</option>
+          </select>
+          <button class="btn full" type="submit">Generate with AI</button>
+        </form>
+      </section>
+      <section class="section section-tight-top">
+        <div data-planner-output class="content"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-credit">TravelNex AI. All rights reserved.</div></footer>
+</body>
+</html>

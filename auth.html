@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TravelNex AI authentication with login, register, and forgot password user flows.">
+  <title>TravelNex AI | Authentication</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="user.css">
+  <script src="script.js" defer></script>
+  <script src="user.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="index.html" class="logo">TravelNex <span>AI</span></a>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="ai-planner.html">AI Planner</a>
+        <a href="packages.html">Packages</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="active" href="auth.html">Authentication</a>
+      </div>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container u-max-780">
+      <h1 class="section-title reveal">Authentication</h1>
+      <p class="section-subtitle reveal">JWT-ready user access flow for login, registration, and password recovery.</p>
+
+      <section class="card panel reveal u-p-24">
+        <div class="auth-switch" role="tablist" aria-label="Authentication options">
+          <button class="active" type="button" data-auth-mode="login">Login</button>
+          <button type="button" data-auth-mode="register">Register</button>
+          <button type="button" data-auth-mode="forgot">Forgot Password</button>
+        </div>
+
+        <div class="auth-box active" data-auth-box="login">
+          <form class="auth-grid" data-auth-form="login">
+            <input class="full" type="email" name="email" placeholder="Email" autocomplete="email" required>
+            <input class="full" type="password" name="password" placeholder="Password" autocomplete="current-password" required>
+            <button class="btn full" type="submit">Login</button>
+          </form>
+        </div>
+
+        <div class="auth-box" data-auth-box="register">
+          <form class="auth-grid" data-auth-form="register">
+            <input class="full" type="text" name="name" placeholder="Full Name" autocomplete="name" required>
+            <input class="full" type="email" name="email" placeholder="Email" autocomplete="email" required>
+            <input class="full" type="password" name="password" placeholder="Create Password" autocomplete="new-password" required>
+            <button class="btn full" type="submit">Create Account</button>
+          </form>
+        </div>
+
+        <div class="auth-box" data-auth-box="forgot">
+          <form class="auth-grid" data-auth-form="forgot">
+            <input class="full" type="email" name="email" placeholder="Enter your account email" autocomplete="email" required>
+            <button class="btn full" type="submit">Send Reset Link</button>
+          </form>
+        </div>
+
+        <p class="status-note" data-auth-status>Submit any form to see API-backed auth response.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="container footer-credit">TravelNex AI. All rights reserved.</div></footer>
+</body>
+</html>
